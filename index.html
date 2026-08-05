@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <title>Footer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
@@ -46,11 +46,15 @@
 
         .offices-label {
             display: block;
-            font-weight: 700;
+            font-weight: 800;
             font-size: 18px;
             color: var(--main-color);
             letter-spacing: 0.5px;
-            margin-bottom: 20px;
+            margin-bottom: 15px;
+        }
+
+        .offices-title {
+            display: none;
         }
 
         .affiliated {
@@ -157,7 +161,7 @@
         }
 
         .affiliates-label {
-            font-weight: 700;
+            font-weight: 800;
             font-size: 18px;
             color: var(--main-color);
             letter-spacing: 0.5px;
@@ -187,14 +191,53 @@
         @media (max-width: 1336px) {
             .footer-main {
                 gap: 18px;
+                flex-wrap: wrap;
+                justify-content: center;
+                text-align: center;
+            }
+
+            .footer-topbar {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .social-links {
+                margin-left: 0;
+                justify-content: center;
+                width: 100%;
             }
 
             .quote {
                 font-size: 24px;
+                margin-left: 0;
+                flex: none;
+                width: 100%;
+                margin-top: 24px;
             }
 
             .affiliates-img {
                 height: 75px;
+            }
+
+            .affiliates-block {
+                align-items: center;
+                width: 100%;
+                margin-top: 24px;
+            }
+
+            .offices-label {
+                display: none;
+            }
+
+            .offices-title {
+                display: block;
+                width: 100%;
+                text-align: center;
+                font-weight: 800;
+                font-size: 18px;
+                color: var(--main-color);
+                letter-spacing: 0.5px;
+                margin-bottom: 15px;
             }
         }
 
@@ -210,41 +253,6 @@
 
             .ym-logo {
                 height: 100px;
-            }
-        }
-
-        /* 992px and below */
-        @media (max-width: 992px) {
-            .footer-topbar {
-                justify-content: center;
-                text-align: center;
-            }
-
-            .social-links {
-                margin-left: 0;
-                justify-content: center;
-                width: 100%;
-            }
-
-            .footer-main {
-                flex-wrap: wrap;
-                justify-content: center;
-                text-align: center;
-            }
-
-            .quote {
-                margin-left: 0;
-                flex: none;
-                width: 100%;
-            }
-
-            .affiliates-block {
-                align-items: center;
-                width: 100%;
-            }
-
-            .offices-label {
-                text-align: center;
             }
         }
 
@@ -272,6 +280,10 @@
             .logo-col {
                 justify-content: center;
                 width: 100%;
+            }
+
+            .affiliates-img {
+                height: 65px;
             }
         }
 
@@ -321,6 +333,8 @@
         </div>
 
         <div class="footer-main">
+
+            <span class="offices-title">OUR OFFICES</span>
 
             <div class="office-col">
                 <span class="offices-label">OUR OFFICES</span>
