@@ -72,9 +72,11 @@
         }
 
         .offices-group {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 36px;
+            display: grid;
+            grid-auto-flow: column;
+            grid-template-rows: repeat(2, auto);
+            row-gap: 14px;
+            column-gap: 36px;
         }
 
         .office-col {
@@ -194,7 +196,7 @@
             }
 
             .offices-group {
-                gap: 24px;
+                column-gap: 24px;
             }
         }
 
@@ -208,7 +210,7 @@
             }
 
             .offices-group {
-                gap: 18px;
+                column-gap: 18px;
                 justify-content: center;
             }
 
@@ -264,7 +266,7 @@
             }
 
             .offices-group {
-                gap: 14px;
+                column-gap: 14px;
             }
 
             .ym-logo {
@@ -290,12 +292,11 @@
             }
 
             .offices-group {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                grid-auto-flow: row;
+                grid-template-rows: none;
                 gap: 24px;
-            }
-
-            .office-col {
-                flex: 0 1 45%;
-                max-width: 45%;
             }
 
             .office-col h4 {
@@ -326,13 +327,11 @@
             }
 
             .offices-group {
-                flex-direction: column;
+                grid-template-columns: 1fr;
                 gap: 20px;
             }
 
             .office-col {
-                flex: 1 1 100%;
-                max-width: 100%;
                 text-align: center;
             }
 
@@ -385,35 +384,45 @@
                     <span class="offices-label">OUR OFFICES</span>
                     <h4>HOME OFFICE</h4>
                     <p>39 Floor, Cebu Exchange Tower<br>Salinas Drive, Cebu City</p>
-                    <h4 style="margin-top:14px;">CEBU</h4>
+                </div>
+                <div class="office-col">
+                    <h4>CEBU</h4>
                     <p>North Reclamation Area<br>Cebu City</p>
                 </div>
                 <div class="office-col">
                     <span class="offices-label" style="visibility:hidden;">OUR OFFICES</span>
                     <h4>MANILA</h4>
                     <p>510 Honorio Lopez Ave.<br>Tondo, Manila City</p>
-                    <h4 style="margin-top:14px;">STA. ROSA</h4>
+                </div>
+                <div class="office-col">
+                    <h4>STA. ROSA</h4>
                     <p>F. Reyes St. Balibago<br>Sta. Rosa, Laguna</p>
                 </div>
                 <div class="office-col">
                     <span class="offices-label" style="visibility:hidden;">OUR OFFICES</span>
                     <h4>CABUYAO</h4>
                     <p>Pulo<br>Cabuyao, Laguna</p>
-                    <h4 style="margin-top:14px;">DAVAO</h4>
+                </div>
+                <div class="office-col">
+                    <h4>DAVAO</h4>
                     <p>JFM Compound<br>Bo. Pampanga, Davao City</p>
                 </div>
                 <div class="office-col">
                     <span class="offices-label" style="visibility:hidden;">OUR OFFICES</span>
                     <h4>GENERAL SANTOS</h4>
                     <p>Brgy. Apopong<br>General Santos City</p>
-                    <h4 style="margin-top:14px;">CAGAYAN DE ORO</h4>
+                </div>
+                <div class="office-col">
+                    <h4>CAGAYAN DE ORO</h4>
                     <p>Baloy, Tablan<br>Cagayan de Oro City</p>
                 </div>
                 <div class="office-col">
                     <span class="offices-label" style="visibility:hidden;">OUR OFFICES</span>
                     <h4>ILOILO</h4>
                     <p>Young Building<br>Jaro, Iloilo City</p>
-                    <h4 style="margin-top:14px;">BACOLOD</h4>
+                </div>
+                <div class="office-col">
+                    <h4>BACOLOD</h4>
                     <p>San Juan St. Banago<br>Bacolod City</p>
                 </div>
                 <div class="office-col">
